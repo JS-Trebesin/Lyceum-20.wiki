@@ -1,1 +1,2 @@
-Welcome to the Lyceum-20 wiki!
+# Javascript - návody/poznámky
+## Obsah vpravo ------->
