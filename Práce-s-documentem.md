@@ -35,4 +35,4 @@ Pomocí prvek.innerText mohu změnit, nečekaně, jeho text
 ### style
 Podobným způsobem můžeme upravit také CSS daného prvku, využijeme k tomu .style.vlastnost
 
-![image](https://user-images.githubusercontent.com/84028625/225427062-4bbd9218-40d0-43c3-b3d9-fc5f95e3c5a6.png)
+![image](https://user-images.githubusercontent.com/84028625/225427207-529ec1c5-9c7a-4570-8bef-73195b39f3d3.png)
