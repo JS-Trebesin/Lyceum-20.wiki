@@ -16,11 +16,11 @@ pomocí document.getElementByID("prvek") mohu označit prvek pouze pomocí id. q
 ![image](https://user-images.githubusercontent.com/84028625/225417666-a08f4eae-f55c-4197-8317-3050cc842b5f.png)
 
 
-## Jak  u querySelectoru tak u getElementById musí vždy název v závorce odpovídat nastavení z HTML
+### Jak  u querySelectoru tak u getElementById musí vždy název v závorce odpovídat nastavení z HTML
 
 ![image](https://user-images.githubusercontent.com/84028625/225419835-9eda620b-95f2-4b91-b2c0-0a58430d8949.png)
 
-## Název proměnné, pod kterou schováváme označený HTML prvek může ale nemusí být stejný jako jako v HTML
+### Název proměnné, pod kterou schováváme označený HTML prvek může ale nemusí být stejný jako jako v HTML
 tento název pak používáme v rámci další práce Javascriptu
 
 ![image](https://user-images.githubusercontent.com/84028625/225421099-f51ce95d-704d-459d-92a2-d4d735d31d0e.png)
