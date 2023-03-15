@@ -1,4 +1,4 @@
-Návody/poznámky
+Poznámky/návody
 
-Obsah vpravo
---------------------------------->
+Obsah najdeš vpravo
+-------------------------------------------------------->
