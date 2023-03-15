@@ -23,5 +23,5 @@ pomocí document.getElementByID("prvek") mohu označit prvek pouze pomocí id. q
 ## Název proměnné, pod kterou schováváme označený HTML prvek může ale nemusí být stejný jako jako v HTML
 tento název pak používáme v rámci další práce Javascriptu
 
-![image](https://user-images.githubusercontent.com/84028625/225420467-f4e11e89-e722-44e6-9a05-061376c0c84b.png)
+![image](https://user-images.githubusercontent.com/84028625/225421099-f51ce95d-704d-459d-92a2-d4d735d31d0e.png)
 
