@@ -1,0 +1,27 @@
+ # Upravování HTML pomocí Javascriptu
+
+## Označení HTML prvku v Javascriptu
+
+
+document je označení pro naší webovou stránku (HTML)
+
+### querySelector
+pomocí document.querySelector("selectorPrvek") mohu označit HTML prvek, buď pomocí id (#nazev) nebo classy (.nazev) nebo celý prvek (body)
+
+![image](https://user-images.githubusercontent.com/84028625/225417935-f000d07e-1d79-4d3f-89b0-8e5cc27807f0.png)
+
+### getElementByID
+pomocí document.getElementByID("prvek") mohu označit prvek pouze pomocí id. querySelector je tedy univerzálnější, u getElementById ale nemusím používat #
+
+![image](https://user-images.githubusercontent.com/84028625/225417666-a08f4eae-f55c-4197-8317-3050cc842b5f.png)
+
+
+## Jak  u querySelectoru tak u getElementById musí vždy název v závorce odpovídat nastavení z HTML
+
+![image](https://user-images.githubusercontent.com/84028625/225419835-9eda620b-95f2-4b91-b2c0-0a58430d8949.png)
+
+## Název proměnné, pod kterou schováváme označený HTML prvek může ale nemusí být stejný jako jako v HTML
+tento název pak používáme v rámci další práce Javascriptu
+
+![image](https://user-images.githubusercontent.com/84028625/225420467-f4e11e89-e722-44e6-9a05-061376c0c84b.png)
+
