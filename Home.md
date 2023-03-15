@@ -1,1 +1,4 @@
-Welcome to the Lyceum-20 wiki!
+Návody/poznámky
+
+Obsah vpravo
+--------------------------------->
