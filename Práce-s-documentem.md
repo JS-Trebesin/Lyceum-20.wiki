@@ -36,3 +36,21 @@ Pomocí prvek.innerText mohu změnit, nečekaně, jeho text
 Podobným způsobem můžeme upravit také CSS daného prvku, využijeme k tomu .style.vlastnost
 
 ![image](https://user-images.githubusercontent.com/84028625/225427207-529ec1c5-9c7a-4570-8bef-73195b39f3d3.png)
+
+
+### value
+Pokud mám input v HTML, mohu přečíst jeho hodnotu (to, co tam uživatel v HTML zadá), pomocí označení .value
+
+![image](https://user-images.githubusercontent.com/84028625/225431575-bbfde64d-9b5c-4311-b090-29344f1722f3.png)
+
+
+S touto hodnotou mohu dále pracovat, třeba ji schovat pod nějakou proměnnou
+
+![image](https://user-images.githubusercontent.com/84028625/225431721-0a0b28f8-5561-451a-af63-66fcb3b2bc72.png)
+
+nebo třeba touto hodnotou přímo přepsat text nějakého prvku
+
+![image](https://user-images.githubusercontent.com/84028625/225432212-bde0294b-3c85-4f68-9036-86c4d8554919.png)
+
+
+
