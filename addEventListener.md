@@ -23,6 +23,6 @@ přidá listener (naslouchač) nějakému prvku
 ![image](https://user-images.githubusercontent.com/84028625/225429332-91bd372c-89dd-43b0-97c3-a9b7eebd3795.png)
 
 
-### Výsledek
+### Výsledek:
 
 ![chameleon](https://user-images.githubusercontent.com/84028625/225429651-3165fc68-79c5-4969-aa43-0435b5ccc59b.gif)
