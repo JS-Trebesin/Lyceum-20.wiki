@@ -22,6 +22,7 @@ lze později přepsat
 pozdrav = "čau"
 ```
 
+proměnná pozdrav tedy bude mít novou hodnotu "čau", která přepsala hodnotu "ahoj"
 
 
 
